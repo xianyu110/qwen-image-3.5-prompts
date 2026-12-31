@@ -1,0 +1,13 @@
+{
+  "model": "qwen-image-3.5",
+  "input": {
+    "prompt": "Change the backdrop to deep olive green, give the sculpted ceramic vase a glossy black glaze, and replace the yellow lemons in the brass bowl with red blood oranges. Keep the travertine plinth, stacked books, dried branches, brass bowl, and lighting unchanged.",
+    "image_urls": [
+      "https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp"
+    ],
+    "size": "auto",
+    "resolution": "1K",
+    "output_format": "png",
+    "consistent_edit": true
+  }
+}

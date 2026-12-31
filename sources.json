@@ -30,6 +30,35 @@
       "label": "Visual Prompt Gallery & Reusable Templates",
       "license": "详见源仓库; 案例图片与提示词归原作者",
       "priority": 2
+    },
+    {
+      "id": "haihe2026-swallow-tea",
+      "owner": "Haihe2026",
+      "repo": "qwen-image-35-swallow-tea",
+      "branch": "main",
+      "model": "Qwen-Image-3.5",
+      "format": "quoted_prompts_md",
+      "path": "prompts.md",
+      "kind": "case",
+      "label": "Swallow Tea · Porcelain Edit Prompts",
+      "license": "MIT; 提示词归原作者",
+      "priority": 3
+    },
+    {
+      "id": "poyoapi-qwen35",
+      "owner": "PoyoAPI",
+      "repo": "Qwen-Image-3.5-API",
+      "branch": "main",
+      "model": "Qwen-Image-3.5",
+      "format": "api_payload_json",
+      "path": "payloads",
+      "recursive": true,
+      "suffix": ".json",
+      "max_files": 30,
+      "kind": "example",
+      "label": "Qwen-Image-3.5 API Payload Examples",
+      "license": "MIT; 提示词归原作者",
+      "priority": 4
     }
   ]
 }

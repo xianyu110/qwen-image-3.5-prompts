@@ -1,0 +1,10 @@
+{
+  "model": "qwen-image-3.5",
+  "input": {
+    "prompt": "Clean isometric 3D icon of a matte ceramic espresso cup with subtle steam curl and a brushed steel saucer, soft studio rim light, crisp silhouette, isolated subject with no backdrop or floor shadow.",
+    "size": "1:1",
+    "resolution": "1K",
+    "output_format": "png",
+    "background": "transparent"
+  }
+}

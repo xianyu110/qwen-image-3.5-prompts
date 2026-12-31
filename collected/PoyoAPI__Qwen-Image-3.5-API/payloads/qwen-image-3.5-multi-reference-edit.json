@@ -1,0 +1,15 @@
+{
+  "model": "qwen-image-3.5",
+  "input": {
+    "prompt": "Keep the travertine plinth, stacked books, and studio lighting from image 1, and integrate the color palette and atmospheric texture inspired by image 2 into the ceramic vase glaze and backdrop for a cohesive editorial still life.",
+    "image_urls": [
+      "https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp",
+      "https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-ref-sample-5258c926c05d.webp"
+    ],
+    "size": "auto",
+    "resolution": "2K",
+    "output_format": "png",
+    "consistent_edit": true,
+    "enable_thinking": true
+  }
+}

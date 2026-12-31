@@ -24,5 +24,15 @@
     "cases/q35-wardrobe-sequence.md": "3d52a3a114620b46ccc0fa7ed20f7dc098e3e503",
     "cases/q35-storybook.md": "28f8d93239f1191dcf712ea12ede1f62ce5220b6",
     "cases/q35-wayfinding.md": "685bb7304f7ee9fe7af5fdfbe3bdde1d9b249427"
+  },
+  "haihe2026-swallow-tea": {
+    "prompts.md": "2ee98ed2001c34151c4e9f35d69bdd8fb4a91542"
+  },
+  "poyoapi-qwen35": {
+    "payloads/qwen-image-3.5-consistent-edit.json": "000851ca103d431fb8193f20fd6084b0d3ed6a97",
+    "payloads/qwen-image-3.5-multi-reference-edit.json": "1aa358504f08755630dc244f9d8e1b375f91c406",
+    "payloads/qwen-image-3.5-text-to-image-1k.json": "a38e81ab467597a8d062320c501cc40da6379d01",
+    "payloads/qwen-image-3.5-text-to-image-2k.json": "18440c9c0b525a242cd97c89d5f97f63bac6621e",
+    "payloads/qwen-image-3.5-transparent-png.json": "19830bfac9c9cfce9eb1c3d8f2b6d9656423ea6c"
   }
 }

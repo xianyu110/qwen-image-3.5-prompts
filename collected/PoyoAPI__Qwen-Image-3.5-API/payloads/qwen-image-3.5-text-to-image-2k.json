@@ -1,0 +1,11 @@
+{
+  "model": "qwen-image-3.5",
+  "input": {
+    "prompt": "Editorial studio still-life on a dark green veined marble plinth against a warm sand backdrop: a ribbed cobalt-blue glass vase, two fresh pears in a speckled ceramic dish, and three linen-bound books stacked neatly on the right, directional afternoon sunlight, crisp 2K detail.",
+    "size": "16:9",
+    "resolution": "2K",
+    "output_format": "png",
+    "enable_thinking": true,
+    "seed": 350202
+  }
+}

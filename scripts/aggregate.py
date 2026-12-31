@@ -197,6 +197,20 @@ def make_entry(src: dict, *, title: str, prompt: str, category: str = "",
 
 def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
     data = json.loads(text)
+    if src["format"] == "api_payload_json":
+        payload = data.get("input", data) if isinstance(data, dict) else {}
+        images = payload.get("image_urls") or []
+        image = images[0] if isinstance(images, list) and images else ""
+        entry = make_entry(
+            src,
+            title=Path(file_path).stem.replace("-", " ").replace("_", " ").title(),
+            prompt=payload.get("prompt", ""),
+            category="api-example",
+            language="en",
+            file_path=file_path,
+            image=image,
+        )
+        return [entry] if entry else []
     items = data if isinstance(data, list) else data.get("prompts", [])
     entries = []
     for item in items:
@@ -218,6 +232,44 @@ def parse_json_entries(src: dict, text: str, file_path: str) -> list[dict]:
 
 
 def parse_markdown_entries(src: dict, text: str, file_path: str) -> list[dict]:
+    if src["format"] == "quoted_prompts_md":
+        entries = []
+        image = raw_asset_url(src, "preview.gif")
+        for sec in re.split(r"(?=^##\s+)", text, flags=re.M):
+            m = re.search(r"^##\s+(.+)$", sec, re.M)
+            if not m or "中文" in m.group(1):
+                continue
+            prompt = "\n".join(re.findall(r"^>\s?(.*)$", sec, re.M)).strip()
+            entry = make_entry(
+                src,
+                title=m.group(1).strip(),
+                prompt=prompt,
+                category="porcelain-edit",
+                language="en",
+                file_path=file_path,
+                image=image,
+            )
+            if entry:
+                entries.append(entry)
+        idx = text.find("## 中文实验")
+        if idx >= 0:
+            cn_count = 0
+            for line in text[idx:].splitlines():
+                m = re.match(r"^\d+\.\s+(.+)$", line.strip())
+                if m and len(m.group(1).strip()) >= 20 and cn_count < 2:
+                    entry = make_entry(
+                        src,
+                        title=f"中文实验 {cn_count + 1}",
+                        prompt=m.group(1).strip(),
+                        category="porcelain-edit",
+                        language="zh",
+                        file_path=file_path,
+                        image=image,
+                    )
+                    if entry:
+                        entries.append(entry)
+                        cn_count += 1
+        return entries
     title = ""
     for line in text.splitlines():
         m = re.match(r"^#\s+(.+?)\s*$", line)
@@ -466,9 +518,9 @@ def main() -> int:
         entries: list[dict] = []
         for file_path, content in files:
             try:
-                if src["format"] == "freebeatfit_qwen35":
+                if src["format"] in ("freebeatfit_qwen35", "api_payload_json"):
                     entries.extend(parse_json_entries(src, content, file_path))
-                elif src["format"] == "beatapi_qwen35_cases":
+                elif src["format"] in ("beatapi_qwen35_cases", "quoted_prompts_md"):
                     entries.extend(parse_markdown_entries(src, content, file_path))
             except Exception as exc:  # noqa: BLE001
                 log(f" PARSE ERROR {src['id']}:{file_path}: {exc}")

@@ -1,6 +1,6 @@
 # Qwen-Image-3.5 提示词目录
 
-> 共 **71** 条（去重后，其中 **56** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
+> 共 **80** 条（去重后，其中 **62** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
 
 ## album-covers (5)
 
@@ -75,6 +75,77 @@ Square single cover for fictional indie duo Slowwave Radio. Looking straight dow
 
 ```text
 Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside an empty late-night laundromat bathed in greenish fluorescent light, a single black umbrella lies open upside down on a scratched folding table, steadily filling from a dripping ceiling tile. Centered across the lower third, classic soft-yellow broadcast subtitles in clean sans serif read: "you left the roof open on purpose".
+```
+
+</details>
+
+## api-example (5)
+
+### Qwen Image 3.5 Consistent Edit
+
+<img src="https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp" alt="Qwen Image 3.5 Consistent Edit" width="360" />
+
+来源：[PoyoAPI/Qwen-Image-3.5-API](https://github.com/PoyoAPI/Qwen-Image-3.5-API/blob/main/payloads/qwen-image-3.5-consistent-edit.json) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Change the backdrop to deep olive green, give the sculpted ceramic vase a glossy black glaze, and replace the yellow lemons in the brass bowl with red blood oranges. Keep the travertine plinth, stacked books, dried branches, brass bowl, and lighting unchanged.
+```
+
+</details>
+
+### Qwen Image 3.5 Multi Reference Edit
+
+<img src="https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp" alt="Qwen Image 3.5 Multi Reference Edit" width="360" />
+
+来源：[PoyoAPI/Qwen-Image-3.5-API](https://github.com/PoyoAPI/Qwen-Image-3.5-API/blob/main/payloads/qwen-image-3.5-multi-reference-edit.json) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Keep the travertine plinth, stacked books, and studio lighting from image 1, and integrate the color palette and atmospheric texture inspired by image 2 into the ceramic vase glaze and backdrop for a cohesive editorial still life.
+```
+
+</details>
+
+### Qwen Image 3.5 Text To Image 1K
+
+来源：[PoyoAPI/Qwen-Image-3.5-API](https://github.com/PoyoAPI/Qwen-Image-3.5-API/blob/main/payloads/qwen-image-3.5-text-to-image-1k.json) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Minimalist exhibition poster on textured matte paper with crisp bilingual typography: headline 'DESIGN FORUM 2026' and subtitle '上海设计论坛' in clean Swiss sans-serif layout, cobalt blue geometric accent on warm off-white stock, studio overhead lighting.
+```
+
+</details>
+
+### Qwen Image 3.5 Text To Image 2K
+
+来源：[PoyoAPI/Qwen-Image-3.5-API](https://github.com/PoyoAPI/Qwen-Image-3.5-API/blob/main/payloads/qwen-image-3.5-text-to-image-2k.json) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Editorial studio still-life on a dark green veined marble plinth against a warm sand backdrop: a ribbed cobalt-blue glass vase, two fresh pears in a speckled ceramic dish, and three linen-bound books stacked neatly on the right, directional afternoon sunlight, crisp 2K detail.
+```
+
+</details>
+
+### Qwen Image 3.5 Transparent Png
+
+来源：[PoyoAPI/Qwen-Image-3.5-API](https://github.com/PoyoAPI/Qwen-Image-3.5-API/blob/main/payloads/qwen-image-3.5-transparent-png.json) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Clean isometric 3D icon of a matte ceramic espresso cup with subtle steam curl and a brushed steel saucer, soft studio rim light, crisp silhouette, isolated subject with no backdrop or floor shadow.
 ```
 
 </details>
@@ -738,6 +809,68 @@ Wide interior view of a repurposed vintage sleeper train carriage transformed in
 
 ```text
 Interior photograph of a micro-bookshop built strictly inside the triangular hollow beneath an antique iron spiral staircase in Lisbon. Every wooden stair riser pulls out as a slim drawer filled with hand-numbered paperbacks; one brass gooseneck lamp swings down from the central iron pole over a single worn leather stool. Terracotta dust, warm oiled oak, and cool daylight spilling from above.
+```
+
+</details>
+
+## porcelain-edit (4)
+
+### 1 · Paint only the belly
+
+<img src="https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif" alt="1 · Paint only the belly" width="360" />
+
+来源：[Haihe2026/qwen-image-35-swallow-tea](https://github.com/Haihe2026/qwen-image-35-swallow-tea/blob/main/prompts.md) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Paint two dark cobalt swallows flying toward one another on the porcelain. The left bird is a little higher and larger. Give each a forked tail and a small vermilion throat. A flowering plum branch enters low on the left, with the thinnest twigs disappearing around the curve. Preserve the soft white window reflection over the pigment. Leave the lid, blue bands and the bird on the cup untouched.
+```
+
+</details>
+
+### 2 · Test the cutout
+
+<img src="https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif" alt="2 · Test the cutout" width="360" />
+
+来源：[Haihe2026/qwen-image-35-swallow-tea](https://github.com/Haihe2026/qwen-image-35-swallow-tea/blob/main/prompts.md) · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Return just this teapot with its lid, original proportions and painted details. Keep the full frame and all object coordinates. Give me a transparent background, including the open space inside the handle. Remove the saucer, tea, petals and cast shadow. Keep the spout opening opaque and dark.
+```
+
+</details>
+
+### 中文实验 1
+
+<img src="https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif" alt="中文实验 1" width="360" />
+
+来源：[Haihe2026/qwen-image-35-swallow-tea](https://github.com/Haihe2026/qwen-image-35-swallow-tea/blob/main/prompts.md) · 语言：zh
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+用 before.png 作底图，只圈出壶颈蓝线下方、足圈上方的壶腹。画两只相向的青花燕子，左高右低，尾羽分叉，喉部一点朱红。梅枝从左下伸入，细枝随弧面收窄。让原有窗光覆盖彩绘，保留壶盖、颈圈、壶嘴、把手和杯上原来的燕子。
+```
+
+</details>
+
+### 中文实验 2
+
+<img src="https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif" alt="中文实验 2" width="360" />
+
+来源：[Haihe2026/qwen-image-35-swallow-tea](https://github.com/Haihe2026/qwen-image-35-swallow-tea/blob/main/prompts.md) · 语言：zh
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+用改好的图片或 after.png，选择可用的 RGBA 输出。单独保留瓷壶与盖子，保持原画布和物体位置。清除茶杯、托盘、花瓣和投影。把手内部也要透明，壶嘴开口仍需保留深色。
 ```
 
 </details>

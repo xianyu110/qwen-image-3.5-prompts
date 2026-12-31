@@ -1,0 +1,13 @@
+{
+  "model": "qwen-image-3.5",
+  "input": {
+    "prompt": "Minimalist exhibition poster on textured matte paper with crisp bilingual typography: headline 'DESIGN FORUM 2026' and subtitle '上海设计论坛' in clean Swiss sans-serif layout, cobalt blue geometric accent on warm off-white stock, studio overhead lighting.",
+    "size": "3:4",
+    "resolution": "1K",
+    "output_format": "png",
+    "enable_thinking": true,
+    "enable_prompt_expansion": true,
+    "prompt_expansion_mode": "agent",
+    "seed": 350101
+  }
+}
