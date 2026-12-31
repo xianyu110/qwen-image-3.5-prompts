@@ -1,0 +1,45 @@
+name: Daily Qwen-Image-3.5 Prompts Sync
+
+# UTC 22:15 = 北京时间次日 06:15
+on:
+  schedule:
+    - cron: '15 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qwen-image-3.5-prompts-daily-sync
+  cancel-in-progress: true
+
+jobs:
+  aggregate:
+    name: Aggregate & Commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run prompt aggregator
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/aggregate.py
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes detected, nothing to commit."
+          else
+            git commit -m "chore: daily sync Qwen-Image-3.5 prompts ($(date -u +%Y-%m-%d))"
+            git push
+          fi

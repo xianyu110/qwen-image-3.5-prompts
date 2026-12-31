@@ -1,0 +1,35 @@
+{
+  "name": "awesome-qwen-image-3.5-prompts",
+  "description": "Qwen-Image-3.5 提示词与案例聚合库，每日自动同步 GitHub 精选仓库 · https://norcanvas.com/",
+  "sources": [
+    {
+      "id": "freebeatfit-qwen35",
+      "owner": "freebeatfit",
+      "repo": "awesome-qwen-image-3-5-prompts",
+      "branch": "main",
+      "model": "Qwen-Image-3.5",
+      "format": "freebeatfit_qwen35",
+      "path": "data/prompts.json",
+      "kind": "prompt",
+      "label": "50 Prompts in 10 Categories",
+      "license": "MIT; 提示词归原作者",
+      "priority": 1
+    },
+    {
+      "id": "beatapi-qwen35",
+      "owner": "BeatAPI",
+      "repo": "awesome-qwen-image-3-5-prompts",
+      "branch": "main",
+      "model": "Qwen-Image-3.5",
+      "format": "beatapi_qwen35_cases",
+      "path": "cases",
+      "recursive": true,
+      "suffix": ".md",
+      "max_files": 100,
+      "kind": "case",
+      "label": "Visual Prompt Gallery & Reusable Templates",
+      "license": "详见源仓库; 案例图片与提示词归原作者",
+      "priority": 2
+    }
+  ]
+}

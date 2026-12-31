@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31 13:46:24",
+  "sources": [
+    {
+      "id": "freebeatfit-qwen35",
+      "owner": "freebeatfit",
+      "repo": "awesome-qwen-image-3-5-prompts",
+      "model": "Qwen-Image-3.5",
+      "label": "50 Prompts in 10 Categories",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/freebeatfit/awesome-qwen-image-3-5-prompts",
+      "files": 1,
+      "entries": 50,
+      "status": "ok"
+    },
+    {
+      "id": "beatapi-qwen35",
+      "owner": "BeatAPI",
+      "repo": "awesome-qwen-image-3-5-prompts",
+      "model": "Qwen-Image-3.5",
+      "label": "Visual Prompt Gallery & Reusable Templates",
+      "license": "详见源仓库; 案例图片与提示词归原作者",
+      "url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts",
+      "files": 21,
+      "entries": 21,
+      "status": "ok"
+    }
+  ]
+}

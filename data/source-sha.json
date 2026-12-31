@@ -1,0 +1,28 @@
+{
+  "freebeatfit-qwen35": {
+    "data/prompts.json": "7353a350f0b602794e23307443ad305c3c22d244"
+  },
+  "beatapi-qwen35": {
+    "cases/q35-cafe-menu.md": "a363ef49e60ac80b8d6276fbca1f9bbb166f22b0",
+    "cases/q35-cat-grid.md": "81c65235e63faa173012bbb8533c507b1680a246",
+    "cases/q35-camera-parts.md": "bd8c3cefc16f11df436b4d0785c4bf4191b4817d",
+    "cases/q35-chalkboard.md": "558ee0f7f954b452452e29f2ad644ddb5494878b",
+    "cases/q35-film-camera.md": "ea9dc626de18a91a695721a33a27a5c16a1aba0e",
+    "cases/q35-fish-heist.md": "f7ffaa0a35591f3bb74f4bd95c3367c1b740f548",
+    "cases/q35-glass-teapot.md": "fb355b43ef2b90e0215073511109fedcaf3e2fa3",
+    "cases/q35-glasshouse.md": "17d09adec64be253cb4918bcbb28f44a1e09827b",
+    "cases/q35-marquee.md": "dfcd82c90440ba2ad4ff84270afa363eadbf1604",
+    "cases/q35-lemonade.md": "dab3b62b259708930244d26c998965b76c674aa2",
+    "cases/q35-neon-alley.md": "939fad9d32c7ccc402803f8e8d87f660d5a05355",
+    "cases/q35-material-type.md": "ceaf5597859bff9042e2f83229cc725b2fade968",
+    "cases/q35-owl-plate.md": "0b8e40b25f8e24383fadcb076d041082ef186d3b",
+    "cases/q35-paper-city.md": "4710230be3a829879afe029265f794dcd6cb34dc",
+    "cases/q35-pottery.md": "6a58a71350cd67fd811fd676d0c733bf0476e8ef",
+    "cases/q35-party-dogs.md": "37e89e8bf50d24dc40ae3053c7d643b040ed7980",
+    "cases/q35-snow-leopard.md": "3d967646250d4ffaa4c09e1cd0ee5e35f301dd6e",
+    "cases/q35-visor.md": "847d6e92ce441dd1cc1294d3659b34b6210a87d6",
+    "cases/q35-wardrobe-sequence.md": "3d52a3a114620b46ccc0fa7ed20f7dc098e3e503",
+    "cases/q35-storybook.md": "28f8d93239f1191dcf712ea12ede1f62ce5220b6",
+    "cases/q35-wayfinding.md": "685bb7304f7ee9fe7af5fdfbe3bdde1d9b249427"
+  }
+}
