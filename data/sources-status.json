@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 13:47:21",
+  "generated_at": "2026-12-31 14:27:11",
   "sources": [
     {
       "id": "freebeatfit-qwen35",
@@ -23,6 +23,30 @@
       "url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts",
       "files": 21,
       "entries": 21,
+      "status": "ok"
+    },
+    {
+      "id": "haihe2026-swallow-tea",
+      "owner": "Haihe2026",
+      "repo": "qwen-image-35-swallow-tea",
+      "model": "Qwen-Image-3.5",
+      "label": "Swallow Tea · Porcelain Edit Prompts",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/Haihe2026/qwen-image-35-swallow-tea",
+      "files": 1,
+      "entries": 4,
+      "status": "ok"
+    },
+    {
+      "id": "poyoapi-qwen35",
+      "owner": "PoyoAPI",
+      "repo": "Qwen-Image-3.5-API",
+      "model": "Qwen-Image-3.5",
+      "label": "Qwen-Image-3.5 API Payload Examples",
+      "license": "MIT; 提示词归原作者",
+      "url": "https://github.com/PoyoAPI/Qwen-Image-3.5-API",
+      "files": 5,
+      "entries": 5,
       "status": "ok"
     }
   ]
