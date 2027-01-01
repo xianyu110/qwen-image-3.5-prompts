@@ -1,6 +1,6 @@
 # Qwen-Image-3.5 提示词目录
 
-> 共 **80** 条（去重后，其中 **62** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
+> 共 **82** 条（去重后，其中 **64** 条含预览图）· 按分类排列 · 点击「展开提示词」复制全文
 
 ## album-covers (5)
 
@@ -977,6 +977,23 @@ Write [quadratic with known roots] on a green classroom board. Show the factoriz
 
 </details>
 
+## Glass and steam (1)
+
+### Steam on two backgrounds
+
+<img src="https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-steam-test-1.jpg" alt="Steam on two backgrounds" width="360" />
+
+来源：[BeatAPI/awesome-qwen-image-3-5-prompts](https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts/blob/main/cases/q35-steam-test.md) · [原帖](https://x.com/holostudioss/status/2138407389246390353) · 作者：@holostudioss · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Create one clear glass teapot half full of [drink] on a transparent background. Point the spout left. Curl a thin ribbon of steam above it. Keep the space above the liquid translucent and the rim highlights sharp. Leave out the table and cast shadow.
+```
+
+</details>
+
 ## Industrial illustration (1)
 
 ### Camera anatomy
@@ -1092,6 +1109,23 @@ Design three matte-black signs under a glass atrium. Assign one destination and 
 
 ```text
 Stage a wet alley at blue hour. Give each storefront one sign from [exact text list], alternating vertical and horizontal panels. Keep a clear vanishing point behind a single umbrella. Reflect the light as soft streaks on the street. Add no extra words.
+```
+
+</details>
+
+## Photo cutouts (1)
+
+### Hair and glass
+
+<img src="https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-hair-bottle-1.jpg" alt="Hair and glass" width="360" />
+
+来源：[BeatAPI/awesome-qwen-image-3-5-prompts](https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts/blob/main/cases/q35-hair-bottle.md) · [原帖](https://x.com/miniheillo/status/2138468894948180004) · 作者：@miniheillo · 语言：en
+
+<details>
+<summary>展开提示词</summary>
+
+```text
+Remove the background from my photo of [subject]. Preserve fine strands, narrow gaps and reflected highlights. Keep the original crop and colors. Return a single transparent PNG without a floor shadow or a checkerboard.
 ```
 
 </details>

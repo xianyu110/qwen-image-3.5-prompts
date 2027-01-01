@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31 14:27:42",
-  "total": 80,
-  "raw_total": 80,
+  "generated_at": "2027-01-01 02:45:17",
+  "total": 82,
+  "raw_total": 82,
   "duplicates_merged": 0,
   "by_model": {
-    "Qwen-Image-3.5": 80
+    "Qwen-Image-3.5": 82
   },
   "by_source": {
-    "beatapi-qwen35": 21,
+    "beatapi-qwen35": 23,
     "freebeatfit-qwen35": 50,
     "poyoapi-qwen35": 5,
     "haihe2026-swallow-tea": 4
@@ -31,6 +31,7 @@
     "Craft photography": 1,
     "Display lettering": 1,
     "Educational layout": 1,
+    "Glass and steam": 1,
     "Industrial illustration": 1,
     "Long edit chains": 1,
     "Material study": 1,
@@ -38,6 +39,7 @@
     "Multi-image fusion": 1,
     "Multilingual signage": 1,
     "Multilingual typography": 1,
+    "Photo cutouts": 1,
     "Product compositing": 1,
     "Product poster": 1,
     "RGBA product cutout": 1,
@@ -68,8 +70,8 @@
       "label": "Visual Prompt Gallery & Reusable Templates",
       "license": "详见源仓库; 案例图片与提示词归原作者",
       "url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts",
-      "files": 21,
-      "entries": 21,
+      "files": 23,
+      "entries": 23,
       "status": "ok"
     },
     {
@@ -207,6 +209,24 @@
       "also_in": []
     },
     {
+      "id": "beatapi-qwen35:9d938cd47e9755a2",
+      "model": "Qwen-Image-3.5",
+      "kind": "case",
+      "source_id": "beatapi-qwen35",
+      "source_repo": "BeatAPI/awesome-qwen-image-3-5-prompts",
+      "source_url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts/blob/main/cases/q35-steam-test.md",
+      "original_url": "https://x.com/holostudioss/status/2138407389246390353",
+      "title": "Steam on two backgrounds",
+      "category": "Glass and steam",
+      "language": "en",
+      "author": "@holostudioss",
+      "image": "https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-steam-test-1.jpg",
+      "tags": [],
+      "prompt": "Create one clear glass teapot half full of [drink] on a transparent background. Point the spout left. Curl a thin ribbon of steam above it. Keep the space above the liquid translucent and the rim highlights sharp. Leave out the table and cast shadow.",
+      "prompt_hash": "9d938cd47e9755a2",
+      "also_in": []
+    },
+    {
       "id": "beatapi-qwen35:ee37dae0659ff19b",
       "model": "Qwen-Image-3.5",
       "kind": "case",
@@ -330,6 +350,24 @@
       "tags": [],
       "prompt": "Stage a wet alley at blue hour. Give each storefront one sign from [exact text list], alternating vertical and horizontal panels. Keep a clear vanishing point behind a single umbrella. Reflect the light as soft streaks on the street. Add no extra words.",
       "prompt_hash": "525b279215b189d4",
+      "also_in": []
+    },
+    {
+      "id": "beatapi-qwen35:27c1155f09eb3d50",
+      "model": "Qwen-Image-3.5",
+      "kind": "case",
+      "source_id": "beatapi-qwen35",
+      "source_repo": "BeatAPI/awesome-qwen-image-3-5-prompts",
+      "source_url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts/blob/main/cases/q35-hair-bottle.md",
+      "original_url": "https://x.com/miniheillo/status/2138468894948180004",
+      "title": "Hair and glass",
+      "category": "Photo cutouts",
+      "language": "en",
+      "author": "@miniheillo",
+      "image": "https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-hair-bottle-1.jpg",
+      "tags": [],
+      "prompt": "Remove the background from my photo of [subject]. Preserve fine strands, narrow gaps and reflected highlights. Keep the original crop and colors. Return a single transparent PNG without a floor shadow or a checkerboard.",
+      "prompt_hash": "27c1155f09eb3d50",
       "also_in": []
     },
     {

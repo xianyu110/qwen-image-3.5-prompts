@@ -23,7 +23,9 @@
     "cases/q35-visor.md": "847d6e92ce441dd1cc1294d3659b34b6210a87d6",
     "cases/q35-wardrobe-sequence.md": "3d52a3a114620b46ccc0fa7ed20f7dc098e3e503",
     "cases/q35-storybook.md": "28f8d93239f1191dcf712ea12ede1f62ce5220b6",
-    "cases/q35-wayfinding.md": "685bb7304f7ee9fe7af5fdfbe3bdde1d9b249427"
+    "cases/q35-wayfinding.md": "685bb7304f7ee9fe7af5fdfbe3bdde1d9b249427",
+    "cases/q35-steam-test.md": "9e72c61f50f7322ba14056f2869eeeec711e9d06",
+    "cases/q35-hair-bottle.md": "5919db6a1113186fc9de4ce63ce808676ab759cb"
   },
   "haihe2026-swallow-tea": {
     "prompts.md": "2ee98ed2001c34151c4e9f35d69bdd8fb4a91542"

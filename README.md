@@ -4,14 +4,14 @@
 
 🔗 **相关站点：** [https://norcanvas.com/](https://norcanvas.com/)
 
-🕒 **最近更新：** `2026-12-31 14:27:42` (UTC) · ⏱️ 每日自动更新（北京时间 06:15）
+🕒 **最近更新：** `2027-01-01 02:45:17` (UTC) · ⏱️ 每日自动更新（北京时间 06:15）
 
 ## 📊 统计
 
 | 指标 | 数量 |
 | --- | ---: |
-| 提示词总数（去重后） | **80** |
-| 含预览图 | 62 |
+| 提示词总数（去重后） | **82** |
+| 含预览图 | 64 |
 | 合并重复条目 | 0 |
 | 聚合源数量 | 4 |
 
@@ -22,7 +22,7 @@
 
 ## 🖼️ 精选案例：图片 + 提示词
 
-> 下方直显 80 条（其中 62 条含预览图）；完整 80 条请进入上方目录。
+> 下方直显 82 条（其中 64 条含预览图）；完整 82 条请进入上方目录。
 
 #### 1. Paper skyline
 
@@ -72,7 +72,15 @@ Photograph a neighborhood theatre after rain at dusk. Set [show title], [opening
 Write [quadratic with known roots] on a green classroom board. Show the factorization beneath it, circle the two solutions and draw the matching curve on labeled axes to the right. Use white chalk and one yellow accent.
 ````
 
-#### 7. Camera anatomy
+#### 7. Steam on two backgrounds
+
+![Steam on two backgrounds](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-steam-test-1.jpg)
+
+````text
+Create one clear glass teapot half full of [drink] on a transparent background. Point the spout left. Curl a thin ribbon of steam above it. Keep the space above the liquid translucent and the rim highlights sharp. Leave out the table and cast shadow.
+````
+
+#### 8. Camera anatomy
 
 ![Camera anatomy](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-camera-parts-1.jpg)
 
@@ -80,7 +88,7 @@ Write [quadratic with known roots] on a green classroom board. Show the factoriz
 Create an exploded side view of [device] based on [parts diagram]. Separate the parts along their assembly axis with equal spacing. Use a warm white background and one leader per label from [approved component list]. Leave unknown parts unlabeled.
 ````
 
-#### 8. Wardrobe edits
+#### 9. Wardrobe edits
 
 ![Wardrobe edits](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-wardrobe-sequence-1.jpg)
 
@@ -88,7 +96,7 @@ Create an exploded side view of [device] based on [parts diagram]. Separate the 
 Begin with [licensed portrait]. Change only the jacket to [fabric]. Use each result as the next reference and repeat with [wardrobe list]. Save every step. Compare the hands, pupils and silhouette to frame one after each change.
 ````
 
-#### 9. Visor reflection
+#### 10. Visor reflection
 
 ![Visor reflection](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-visor-1.jpg)
 
@@ -96,7 +104,7 @@ Begin with [licensed portrait]. Change only the jacket to [fabric]. Use each res
 Frame a close-up of [helmet] above a planet. Place the bright horizon below the helmet and repeat it as a compressed curve on the visor. Use one hard rim light and preserve detail in the white fabric.
 ````
 
-#### 10. Café menu
+#### 11. Café menu
 
 ![Café menu](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-cafe-menu-1.jpg)
 
@@ -104,7 +112,7 @@ Frame a close-up of [helmet] above a planet. Place the bright horizon below the 
 Photograph a [café specialty] beside a flat cream menu in morning light. Print [menu title] above [bilingual item and price pairs]. Align decimals along the right edge. Keep the cup shadow off every line of type.
 ````
 
-#### 11. Five party hats
+#### 12. Five party hats
 
 ![Five party hats](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-party-dogs-1.jpg)
 
@@ -112,7 +120,7 @@ Photograph a [café specialty] beside a flat cream menu in morning light. Print 
 Use the supplied animal portraits in their given order. Pair each with the accessory at the matching position in the second set. Seat them on a pink seamless backdrop with confetti behind them. Keep ears visible and preserve individual coat markings.
 ````
 
-#### 12. Wayfinding
+#### 13. Wayfinding
 
 ![Wayfinding](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-wayfinding-1.jpg)
 
@@ -120,7 +128,7 @@ Use the supplied animal portraits in their given order. Pair each with the acces
 Design three matte-black signs under a glass atrium. Assign one destination and one arrow to each. Set [approved translations] in the supplied reading directions and keep arrows away from line breaks. Center the camera at eye height.
 ````
 
-#### 13. Neon signs
+#### 14. Neon signs
 
 ![Neon signs](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-neon-alley-1.jpg)
 
@@ -128,7 +136,15 @@ Design three matte-black signs under a glass atrium. Assign one destination and 
 Stage a wet alley at blue hour. Give each storefront one sign from [exact text list], alternating vertical and horizontal panels. Keep a clear vanishing point behind a single umbrella. Reflect the light as soft streaks on the street. Add no extra words.
 ````
 
-#### 14. Backdrop swap
+#### 15. Hair and glass
+
+![Hair and glass](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-hair-bottle-1.jpg)
+
+````text
+Remove the background from my photo of [subject]. Preserve fine strands, narrow gaps and reflected highlights. Keep the original crop and colors. Return a single transparent PNG without a floor shadow or a checkerboard.
+````
+
+#### 16. Backdrop swap
 
 ![Backdrop swap](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-lemonade-1.jpg)
 
@@ -136,7 +152,7 @@ Stage a wet alley at blue hour. Give each storefront one sign from [exact text l
 Cut out [drink photo] once. Place the same glass on [color A] and [color B] in a side-by-side comparison. Keep ice, rim, garnish and straw registered to the same coordinates. Let the backdrop show through clear glass.
 ````
 
-#### 15. Camera poster
+#### 17. Camera poster
 
 ![Camera poster](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-film-camera-1.jpg)
 
@@ -144,7 +160,7 @@ Cut out [drink photo] once. Place the same glass on [color A] and [color B] in a
 Use [product photos] to illustrate a vintage camera poster. Set a large lens against warm yellow paper and a red diagonal. Add a film canister behind it. Reserve a dark lower band for [approved headline]. Keep unrelated logos out.
 ````
 
-#### 16. Glass edges
+#### 18. Glass edges
 
 ![Glass edges](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-glass-teapot-1.jpg)
 
@@ -152,7 +168,7 @@ Use [product photos] to illustrate a vintage camera poster. Set a large lens aga
 Isolate [glass object] from my reference on a transparent canvas. Keep the rim highlights, liquid level and faint steam. Remove the table and its reflection. Export RGBA and check the edge against dark and light backgrounds.
 ````
 
-#### 17. Storybook poster
+#### 19. Storybook poster
 
 ![Storybook poster](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-storybook-1.jpg)
 
@@ -160,7 +176,7 @@ Isolate [glass object] from my reference on a transparent canvas. Keep the rim h
 Combine [character sheets] with [artwork references] into a late Victorian exhibition poster. Place a presenter at the right, the children at the left and the supplied prints on the wall. Reserve the arch above them for [exact headline].
 ````
 
-#### 18. Owl field guide
+#### 20. Owl field guide
 
 ![Owl field guide](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-owl-plate-1.jpg)
 
@@ -168,7 +184,7 @@ Combine [character sheets] with [artwork references] into a late Victorian exhib
 Paint [six species] as a naturalist’s plate on ivory paper. Arrange two rows of three at a consistent scale. Show a diagnostic feature for each bird. Copy common and scientific names from [verified taxonomy] exactly beneath each portrait.
 ````
 
-#### 19. Sketch to film
+#### 21. Sketch to film
 
 ![Sketch to film](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-fish-heist-2.jpg)
 
@@ -176,7 +192,7 @@ Paint [six species] as a naturalist’s plate on ivory paper. Arrange two rows o
 Turn my attached drawing into a live-action [genre] still. Keep the car angle, two passengers, raised prop and exact plate text. Use a low tracking camera with sunlight on the windscreen. Preserve the joke while correcting limb length.
 ````
 
-#### 20. Material type
+#### 22. Material type
 
 ![Material type](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-material-type-1.jpg)
 
@@ -184,7 +200,7 @@ Turn my attached drawing into a live-action [genre] still. Keep the car angle, t
 Construct [short word] as freestanding letters on a clear background. Match one texture swatch to each letter from left to right. Preserve the counters in rounded forms. Use a single softbox so the highlights line up.
 ````
 
-#### 21. Snow on fur
+#### 23. Snow on fur
 
 ![Snow on fur](https://raw.githubusercontent.com/BeatAPI/awesome-qwen-image-3-5-prompts/main/assets/q35-snow-leopard-1.jpg)
 
@@ -192,7 +208,7 @@ Construct [short word] as freestanding letters on a clear background. Match one 
 Photograph [animal] in falling snow with a long lens. Focus on the nearest eye, separate individual whiskers and show powder caught on the ears. Let foreground flakes blur against a slate mountain backdrop.
 ````
 
-#### 22. Clear cassette filled with halved figs
+#### 24. Clear cassette filled with halved figs
 
 ![Clear cassette filled with halved figs](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-glass-cassettes-cover.jpg)
 
@@ -200,7 +216,7 @@ Photograph [animal] in falling snow with a long lens. Focus on the nearest eye, 
 Overhead square photograph on a scratched slate table. A clear plastic cassette tape has its two reels replaced by halved ripe figs, with thin brown magnetic ribbon gently unspooling out of the casing into a loose spiral. In the top left margin, tiny lowercase monospaced white text reads "tomasz kruk" right above "seed side". Crisp north-window daylight catches the wet glistening seeds trapped inside the plastic shell.
 ````
 
-#### 23. Peeling record sleeve revealing cobalt felt
+#### 25. Peeling record sleeve revealing cobalt felt
 
 ![Peeling record sleeve revealing cobalt felt](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-vinyl-jacket-peeled.jpg)
 
@@ -208,7 +224,7 @@ Overhead square photograph on a scratched slate table. A clear plastic cassette 
 Square vinyl jacket built around a trompe-l'oeil gag: the upper right corner of the matte cream cardboard sleeve curls cleanly peeled back to expose rich cobalt blue wool felt underneath, pinned flat by one shiny silver paperclip. Printed along the intact left corner in bold rounded black grotesque type: "HESTER BELL — SECOND SKIN". Soft studio shadow falls strictly beneath the lifted flap.
 ````
 
-#### 24. Photocopy tour poster for Moth and Radiator
+#### 26. Photocopy tour poster for Moth and Radiator
 
 ![Photocopy tour poster for Moth and Radiator](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-rainy-tour-broadsheet.jpg)
 
@@ -216,7 +232,7 @@ Square vinyl jacket built around a trompe-l'oeil gag: the upper right corner of 
 Tour poster layout for fictional trio Moth & Radiator. Top third: high-contrast photocopy-grain black-and-white photograph of a steaming cast-iron radiator with one damp wool glove draped across the top. Middle band in tall condensed cream letters on rust red: "AUTUMN RADIATOR TOUR". Lower half split into two left-aligned columns in clean grotesque caps: "OCT 03 BRISTOL", "OCT 07 GLASGOW", "OCT 11 DUBLIN", "OCT 15 LEEDS". Bottom center tiny footer: "all rooms seated · no encore before nine".
 ````
 
-#### 25. Rotary phone submerged in quiet bathtub
+#### 27. Rotary phone submerged in quiet bathtub
 
 ![Rotary phone submerged in quiet bathtub](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-half-submerged-single.jpg)
 
@@ -224,7 +240,7 @@ Tour poster layout for fictional trio Moth & Radiator. Top third: high-contrast 
 Square single cover for fictional indie duo Slowwave Radio. Looking straight down into a shallow clear bathtub where an antique dark green rotary phone rests on the porcelain floor, its coiled cord floating slowly upward toward the surface and curling toward the lens. Centered near the top edge, thin widely spaced white Songti characters read "深水来电", above tiny sans capitals reading "SLOWWAVE RADIO".
 ````
 
-#### 26. Upside-down umbrella catching laundromat ceiling leak
+#### 28. Upside-down umbrella catching laundromat ceiling leak
 
 ![Upside-down umbrella catching laundromat ceiling leak](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-lyric-still-laundromat.jpg)
 
@@ -232,7 +248,7 @@ Square single cover for fictional indie duo Slowwave Radio. Looking straight dow
 Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside an empty late-night laundromat bathed in greenish fluorescent light, a single black umbrella lies open upside down on a scratched folding table, steadily filling from a dripping ceiling tile. Centered across the lower third, classic soft-yellow broadcast subtitles in clean sans serif read: "you left the roof open on purpose".
 ````
 
-#### 27. Qwen Image 3.5 Consistent Edit
+#### 29. Qwen Image 3.5 Consistent Edit
 
 ![Qwen Image 3.5 Consistent Edit](https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp)
 
@@ -240,7 +256,7 @@ Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside 
 Change the backdrop to deep olive green, give the sculpted ceramic vase a glossy black glaze, and replace the yellow lemons in the brass bowl with red blood oranges. Keep the travertine plinth, stacked books, dried branches, brass bowl, and lighting unchanged.
 ````
 
-#### 28. Qwen Image 3.5 Multi Reference Edit
+#### 30. Qwen Image 3.5 Multi Reference Edit
 
 ![Qwen Image 3.5 Multi Reference Edit](https://storage.poyo.ai/models/qwen-image-3-5/examples/edit-input-stilllife-51cc07390bf1.webp)
 
@@ -248,7 +264,7 @@ Change the backdrop to deep olive green, give the sculpted ceramic vase a glossy
 Keep the travertine plinth, stacked books, and studio lighting from image 1, and integrate the color palette and atmospheric texture inspired by image 2 into the ceramic vase glaze and backdrop for a cohesive editorial still life.
 ````
 
-#### 29. Folded kraft-paper fox courier on bicycle
+#### 31. Folded kraft-paper fox courier on bicycle
 
 ![Folded kraft-paper fox courier on bicycle](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-origami-fox-courier.jpg)
 
@@ -256,7 +272,7 @@ Keep the travertine plinth, stacked books, and studio lighting from image 1, and
 A lanky fox courier constructed entirely from crisp folded kraft parcel paper and matte masking tape, leaning forward mid-pedal on an oversized weathered brass bicycle. Brown shipping twine forms his satchel strap, and a tiny red stamped label glued to his folded ear reads "FRAGILE". Real afternoon sunlight rakes across wet cobblestones, casting sharp geometric paper-crease shadows.
 ````
 
-#### 30. Nocturnal moth archivist reading index drawer
+#### 32. Nocturnal moth archivist reading index drawer
 
 ![Nocturnal moth archivist reading index drawer](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-librarian-moth-lantern.jpg)
 
@@ -264,7 +280,7 @@ A lanky fox courier constructed entirely from crisp folded kraft parcel paper an
 A nocturnal archivist moth stands upright between towering oak card-catalog cabinets wearing a fitted tweed vest and tiny fingerless wool gloves. Holding a warm amber glass jar containing one glowing firefly close to an open index drawer, fine library dust drifts past her feathery antennae and papery layered wing edges.
 ````
 
-#### 31. Spectacled octopus stamping damp harbor passport
+#### 33. Spectacled octopus stamping damp harbor passport
 
 ![Spectacled octopus stamping damp harbor passport](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-octopus-customs-officer.jpg)
 
@@ -272,7 +288,7 @@ A nocturnal archivist moth stands upright between towering oak card-catalog cabi
 A plump octogenarian octopus acting as a sleepy harbor customs officer sits atop stacked salt-stained wooden crates behind a tiny mahogany desk. Half-moon brass spectacles rest on the tip of his mantle while three tentacles work simultaneously—one stamping a damp blue passport, one lifting a chipped teacup, and one winding an antique pocket watch. Cool overcast harbor light filters through a crusty round porthole.
 ````
 
-#### 32. Stilt shepherd herding tiny rain clouds
+#### 34. Stilt shepherd herding tiny rain clouds
 
 ![Stilt shepherd herding tiny rain clouds](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-cloud-shepherd-stilt.jpg)
 
@@ -280,7 +296,7 @@ A plump octogenarian octopus acting as a sleepy harbor customs officer sits atop
 Viewed from far below against an expansive pale sky: a gangly shepherd crosses gleaming wet salt flats on wooden stilts six meters tall, dressed in a weathered felt cloak and swinging a long bamboo crook to guide three low, waist-high sheep-sized storm clouds drifting obediently ahead of him, each trailing a neat dark oval of falling rain on the pale crust below.
 ````
 
-#### 33. Teapot robot gluing crack with gold
+#### 35. Teapot robot gluing crack with gold
 
 ![Teapot robot gluing crack with gold](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-porcelain-robot-mender.jpg)
 
@@ -288,7 +304,7 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 A squat domestic service robot built from chipped blue-and-white porcelain teapots and tarnished brass joints sits cross-legged on a woven tatami mat, carefully mending a hairline crack across its own knee with a fine gold lacquer brush. Soft diffused morning daylight through a paper shoji screen glints across glaze crazing and dusty screw heads.
 ````
 
-#### 34. 1 · Paint only the belly
+#### 36. 1 · Paint only the belly
 
 ![1 · Paint only the belly](https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif)
 
@@ -296,7 +312,7 @@ A squat domestic service robot built from chipped blue-and-white porcelain teapo
 Paint two dark cobalt swallows flying toward one another on the porcelain. The left bird is a little higher and larger. Give each a forked tail and a small vermilion throat. A flowering plum branch enters low on the left, with the thinnest twigs disappearing around the curve. Preserve the soft white window reflection over the pigment. Leave the lid, blue bands and the bird on the cup untouched.
 ````
 
-#### 35. 2 · Test the cutout
+#### 37. 2 · Test the cutout
 
 ![2 · Test the cutout](https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif)
 
@@ -304,7 +320,7 @@ Paint two dark cobalt swallows flying toward one another on the porcelain. The l
 Return just this teapot with its lid, original proportions and painted details. Keep the full frame and all object coordinates. Give me a transparent background, including the open space inside the handle. Remove the saucer, tea, petals and cast shadow. Keep the spout opening opaque and dark.
 ````
 
-#### 36. 中文实验 1
+#### 38. 中文实验 1
 
 ![中文实验 1](https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif)
 
@@ -312,7 +328,7 @@ Return just this teapot with its lid, original proportions and painted details. 
 用 before.png 作底图，只圈出壶颈蓝线下方、足圈上方的壶腹。画两只相向的青花燕子，左高右低，尾羽分叉，喉部一点朱红。梅枝从左下伸入，细枝随弧面收窄。让原有窗光覆盖彩绘，保留壶盖、颈圈、壶嘴、把手和杯上原来的燕子。
 ````
 
-#### 37. 中文实验 2
+#### 39. 中文实验 2
 
 ![中文实验 2](https://raw.githubusercontent.com/Haihe2026/qwen-image-35-swallow-tea/main/preview.gif)
 
@@ -320,7 +336,7 @@ Return just this teapot with its lid, original proportions and painted details. 
 用改好的图片或 after.png，选择可用的 RGBA 输出。单独保留瓷壶与盖子，保持原画布和物体位置。清除茶杯、托盘、花瓣和投影。把手内部也要透明，壶嘴开口仍需保留深色。
 ````
 
-#### 38. Baker exhaling flour dust at dawn
+#### 40. Baker exhaling flour dust at dawn
 
 ![Baker exhaling flour dust at dawn](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-baker-flour-eyebrows.jpg)
 
@@ -328,7 +344,7 @@ Return just this teapot with its lid, original proportions and painted details. 
 A stout forty-five-year-old woman rests both forearms heavily on a scratched stainless steel dough table at dawn, eyes closed, exhaling hard enough that a tiny puff of white flour lifts cleanly off her eyelashes and thick eyebrows. Her heavy linen apron is darkened at the waist, hair tied up in a faded blue scarf, warm orange oven glow entering gently from camera left.
 ````
 
-#### 39. Burmese watchmaker with eye loupe ring
+#### 41. Burmese watchmaker with eye loupe ring
 
 ![Burmese watchmaker with eye loupe ring](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-watchmaker-loupe-tan.jpg)
 
@@ -336,7 +352,7 @@ A stout forty-five-year-old woman rests both forearms heavily on a scratched sta
 Tight doorway portrait of a seventy-year-old Burmese watchmaker who has just pulled off his brass jeweler's loupe, leaving a deep pale circular indentation around his right eye socket against sun-browned skin. He wears a slightly stretched cotton undershirt, fine machine oil darkens one thumbnail, and late afternoon bounce light from the street catches the gray stubble along his wry, tired smile.
 ````
 
-#### 40. Luthier holding spruce cello back skyward
+#### 42. Luthier holding spruce cello back skyward
 
 ![Luthier holding spruce cello back skyward](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-cello-luthier-hands.jpg)
 
@@ -344,7 +360,7 @@ Tight doorway portrait of a seventy-year-old Burmese watchmaker who has just pul
 Environmental portrait of a lean twenty-eight-year-old Black luthier photographed from chest height in a narrow attic workshop. He lifts a half-carved spruce cello back up against a dusty skylight to check its wood thickness; glowing amber light passes through the thin plate and illuminates his cheek, nose bridge, and steady focused eyes while his flannel shirt sinks into cool shadow.
 ````
 
-#### 41. Teen swimmer with frozen braids on bus
+#### 43. Teen swimmer with frozen braids on bus
 
 ![Teen swimmer with frozen braids on bus](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-swimmer-steam-bus.jpg)
 
@@ -352,7 +368,7 @@ Environmental portrait of a lean twenty-eight-year-old Black luthier photographe
 Documentary winter morning shot beside a fogged commuter bus window: a broad-shouldered teenage girl in a bulky dark puffer jacket sits quietly holding a warm foil-wrapped bun against her collarbone, the very tips of her damp braided hair frozen stiff with tiny frost crystals from an outdoor lap pool, looking past the city blur with quiet pride.
 ````
 
-#### 42. 雨后菜市场大爷举伞得意落子
+#### 44. 雨后菜市场大爷举伞得意落子
 
 ![雨后菜市场大爷举伞得意落子](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-chess-uncle-umbrella.jpg)
 
@@ -360,7 +376,7 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 雨后菜市场转角的竖幅纪实肖像：一位微胖的六十多岁大爷坐在蓝色矮塑料凳上，手里捏着一枚磨得发亮的木头“炮”，半边眉毛得意挑起，正准备啪地落子。他头顶斜撑着一把断了一根伞骨的透明塑料伞，右肩湿透发深，脚边放着两袋刚买的青菜和沾满泥点的解放鞋。背景是潮湿昏黄的卷帘门，柔散天光里皮肤毛孔与笑纹清晰自然。
 ````
 
-#### 43. Blind shadows spelling late on plaster
+#### 45. Blind shadows spelling late on plaster
 
 ![Blind shadows spelling late on plaster](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-shadow-spells-late.jpg)
 
@@ -368,7 +384,7 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 Late-afternoon sunlight cuts through tall Venetian blinds onto a bare plaster wall, and two subtly bent slats warp the crisp shadow bars so they spell "LATE" in stretched serif capitals right above a tiny brass light switch.
 ````
 
-#### 44. Rain-melted alley poster reading dry soon
+#### 46. Rain-melted alley poster reading dry soon
 
 ![Rain-melted alley poster reading dry soon](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-wet-paint-exhibition.jpg)
 
@@ -376,7 +392,7 @@ Late-afternoon sunlight cuts through tall Venetian blinds onto a bare plaster wa
 Documentation photo of a wheat-pasted gallery poster hung too low on a damp brick alley wall. Its giant white block headline "DRY SOON" has sagged halfway down the wet paper in the rain, the O stretched into a long teardrop and the N leaning toward the gutter, while the small crisp black subtitle glued cleanly beneath it reads "Exhibition of Patience · Room 4".
 ````
 
-#### 45. Risograph midnight harbor ferry timetable poster
+#### 47. Risograph midnight harbor ferry timetable poster
 
 ![Risograph midnight harbor ferry timetable poster](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-night-ferry-timetable.jpg)
 
@@ -384,7 +400,7 @@ Documentation photo of a wheat-pasted gallery poster hung too low on a damp bric
 Layout spec for a folded risograph poster advertising a nonexistent midnight harbor ferry. Top band in burnt-orange ink: huge bold condensed sans headline "夜航" slightly offset from the margin. Middle zone split into three hairline-ruled columns listing "23:10", "00:40", and "02:05" underneath three tiny stamp silhouettes of a teacup, a lantern, and a sleeping cat. Bottom strip in dark teal serif: "末班船只等不赶时间的人". Raw cream paper texture, visible ink grain, and slight color misregistration along the right edge.
 ````
 
-#### 46. Unspooling woolen thread spelling concert date
+#### 48. Unspooling woolen thread spelling concert date
 
 ![Unspooling woolen thread spelling concert date](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-unraveling-concert-date.jpg)
 
@@ -392,7 +408,7 @@ Layout spec for a folded risograph poster advertising a nonexistent midnight har
 Print brief: single-color black silkscreen poster on cheap newsprint. In the center, one continuous woolen thread unwinds off a falling wooden button; as it drops through the empty frame, its loose loops spell "JUNE 14" in shaky handwritten script spanning most of the width. Top left corner in tiny rigid typewriter caps: "THE LOOM HOUSE". Bottom right in small italic serif: "doors at eight · bring a jacket". Keep the rest of the sheet bare paper except for one faint thumbprint smudge near the bottom margin.
 ````
 
-#### 47. 竹筷挑面拼出趁热海报
+#### 49. 竹筷挑面拼出趁热海报
 
 ![竹筷挑面拼出趁热海报](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-subway-noodle-poster.jpg)
 
@@ -400,7 +416,7 @@ Print brief: single-color black silkscreen poster on cheap newsprint. In the cen
 地铁灯箱里的夜宵面馆竖版海报：一双竹筷从画面底部猛地挑起一整团热气腾腾的碱水面，面条在半空甩出极细的弧线，刚好自然拼成两个手写感粗黑体大字“趁热”。左上角小字用米白圆体写着“巷口三号 · 凌晨三点熄灯”。背景是深墨绿釉面瓷砖，蒸腾的水汽糊掉右下角一小块，边缘微微泛出灯箱灯管的冷白光晕。
 ````
 
-#### 48. Cyclist leaning hard across harbor ice
+#### 50. Cyclist leaning hard across harbor ice
 
 ![Cyclist leaning hard across harbor ice](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-shoe-grip-ice.jpg)
 
@@ -408,7 +424,7 @@ Print brief: single-color black silkscreen poster on cheap newsprint. In the cen
 Low ground-level shot across wet black harbor ice where a delivery cyclist leans sharply into a fast corner wearing tan CRAGSOLE sneakers, every rubber tread biting clean white arcs into the surface without slipping, with small bold white caps in the lower right reading "CRAGSOLE — STAY STUCK".
 ````
 
-#### 49. Falling travel mug keeping coffee sealed
+#### 51. Falling travel mug keeping coffee sealed
 
 ![Falling travel mug keeping coffee sealed](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-spillproof-mug-cat.jpg)
 
@@ -416,7 +432,7 @@ Low ground-level shot across wet black harbor ice where a delivery cyclist leans
 Frozen split-second studio photograph just after an orange tabby cat's paw shoves a matte cream ceramic travel mug clear off the edge of a white desk; the mug tilts nearly horizontal in mid-air while its dark coffee stays completely locked inside the snap lid with zero drops escaping. Bottom left in compact bold black capitals: "STILLCUP · GRAVITY LOST".
 ````
 
-#### 50. Full umbrella sliding from vermilion envelope
+#### 52. Full umbrella sliding from vermilion envelope
 
 ![Full umbrella sliding from vermilion envelope](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-pocket-umbrella-envelope.jpg)
 
@@ -424,7 +440,7 @@ Frozen split-second studio photograph just after an orange tabby cat's paw shove
 Clean overhead tabletop product shot on warm gray cotton paper. A bright vermilion paper envelope has been sliced neatly along its top flap, and sliding halfway out of it—impossibly flat and folded crisp—is a full-size ribbed black umbrella bearing small white sans lettering "FLATDRIP" on its tie strap. Soft diffuse daylight catches realistic paper curl and crisp shadow.
 ````
 
-#### 51. Man furiously typing in silent library
+#### 53. Man furiously typing in silent library
 
 ![Man furiously typing in silent library](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-silent-keyboard-library.jpg)
 
@@ -432,7 +448,7 @@ Clean overhead tabletop product shot on warm gray cotton paper. A bright vermili
 Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled reading room, a man leans forward typing furiously on a pale sage-green mechanical keyboard while six elderly readers and a stern librarian sit inches from his elbows completely unbothered—one woman asleep upright with an open dictionary balanced flat on her glasses. Bottom right in crisp charcoal sans: "Hushkey. Loud thoughts, quiet desk."
 ````
 
-#### 52. Slate flask holding dry ring in snow
+#### 54. Slate flask holding dry ring in snow
 
 ![Slate flask holding dry ring in snow](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-thermos-snow-melt.jpg)
 
@@ -440,7 +456,7 @@ Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled rea
 Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate stainless vacuum flask sits upright in ten centimeters of fresh powder; the snow resting directly against its lower steel wall remains completely unmelted and crisp, while pale evening frost clings softly around the cap rim. Clean white sans lettering at the top right corner reads "暖屿 · 锁温十二小时".
 ````
 
-#### 53. Desert bus shelter converted into aquarium
+#### 55. Desert bus shelter converted into aquarium
 
 ![Desert bus shelter converted into aquarium](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-desert-bus-stop-fish.jpg)
 
@@ -448,7 +464,7 @@ Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate sta
 Dry documentary photo of a sun-bleached rural bus shelter standing alone beside red scrubland. Its entire glass back panel has been sealed and filled with clear river water, turning the waiting bench into a glowing freshwater aquarium where silver carp glide slowly behind faded peeling route maps. Harsh noon sun projects bright caustic ripples across dusty asphalt.
 ````
 
-#### 54. Miniature blue whale swimming inside washer
+#### 56. Miniature blue whale swimming inside washer
 
 ![Miniature blue whale swimming inside washer](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-laundromat-whale-wash.jpg)
 
@@ -456,7 +472,7 @@ Dry documentary photo of a sun-bleached rural bus shelter standing alone beside 
 Straight-on street view through the plate glass of a completely ordinary midnight coin laundromat. Inside the large central steel front-loading washing machine, a miniature blue whale glides calmly through soapy turquoise foam, glowing softly from the drum's own yellow bulb while a sleepy man in flip-flops waits right beside it staring down at his phone.
 ````
 
-#### 55. Rooftop scramble just before mug falls
+#### 57. Rooftop scramble just before mug falls
 
 ![Rooftop scramble just before mug falls](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-rooftop-umbrella-chase.jpg)
 
@@ -464,7 +480,7 @@ Straight-on street view through the plate glass of a completely ordinary midnigh
 Ultra-wide dusk panorama across wet slate rooftops: a teenager lunges cautiously along a narrow brick parapet reaching for a runaway golden umbrella spinning on the wind, three startled pigeons bursting upward from the ledge while a steaming ceramic mug left unattended on the chimney lip tilts just past its tipping point.
 ````
 
-#### 56. Subway escalator ascending into wildflower meadow
+#### 58. Subway escalator ascending into wildflower meadow
 
 ![Subway escalator ascending into wildflower meadow](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-escalator-into-meadow.jpg)
 
@@ -472,7 +488,7 @@ Ultra-wide dusk panorama across wet slate rooftops: a teenager lunges cautiously
 Looking straight up a sterile brushed-steel subway escalator at morning rush hour: instead of reaching a glass street canopy, the top landing opens abruptly into a blindingly bright knee-high wildflower meadow under clear blue sky, a few white dandelions leaning gently down across the moving black rubber steps while office commuters keep looking at their bags.
 ````
 
-#### 57. Weathered upright piano on misty terrace
+#### 59. Weathered upright piano on misty terrace
 
 ![Weathered upright piano on misty terrace](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-tea-field-piano.jpg)
 
@@ -480,7 +496,7 @@ Looking straight up a sterile brushed-steel subway escalator at morning rush hou
 Early morning fog drifts silently across terraced green tea hills in Fujian. Wedged level onto a narrow stone terrace sits a weathered upright wooden piano with its hinged lid propped open by a notched bamboo stick; painted cleanly in faded white serif across the dark fallboard are two Chinese characters: "山风". Fine condensation beads lightly along the black keys.
 ````
 
-#### 58. Cedar rooftop bathhouse mirroring half moon
+#### 60. Cedar rooftop bathhouse mirroring half moon
 
 ![Cedar rooftop bathhouse mirroring half moon](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-rooftop-bathhouse-moon.jpg)
 
@@ -488,7 +504,7 @@ Early morning fog drifts silently across terraced green tea hills in Fujian. Wed
 A minimalist cedar soaking bathhouse perched flat on a gravelly urban commercial rooftop framed by dark cooling towers and blinking red radio masts. One shallow black slate pool mirrors a crisp pale half-moon cleanly while thin white steam drifts sideways between slatted cypress windbreaks.
 ````
 
-#### 59. Concrete listening bar with recessed pit
+#### 61. Concrete listening bar with recessed pit
 
 ![Concrete listening bar with recessed pit](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-sunken-listening-room.jpg)
 
@@ -496,7 +512,7 @@ A minimalist cedar soaking bathhouse perched flat on a gravelly urban commercial
 Architectural interior brief: quiet sunken vinyl listening bar cast in raw board-formed concrete. Floor-to-ceiling birch record shelves surround a low recessed conversation pit lined with indigo linen cushions facing a single walnut turntable console. Mounted neatly beside the doorway, a small backlit brushed brass plaque reads "静听室". Warm amber cove lighting grazes the raw concrete ceiling seam.
 ````
 
-#### 60. Lap pool running through Victorian greenhouse
+#### 62. Lap pool running through Victorian greenhouse
 
 ![Lap pool running through Victorian greenhouse](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-greenhouse-swimming-pool.jpg)
 
@@ -504,7 +520,7 @@ Architectural interior brief: quiet sunken vinyl listening bar cast in raw board
 A long narrow lap pool occupies the entire center aisle of a restored Victorian cast-iron greenhouse. Warm steam curls waist-high off emerald water, misting the lower glass panes while huge banana palms and trailing ferns arch overhead, breaking crisp winter sunlight into pale stripes across wet quarry tiles.
 ````
 
-#### 61. One-chair barbershop inside sleeper train carriage
+#### 63. One-chair barbershop inside sleeper train carriage
 
 ![One-chair barbershop inside sleeper train carriage](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-train-barber-carriage.jpg)
 
@@ -512,7 +528,7 @@ A long narrow lap pool occupies the entire center aisle of a restored Victorian 
 Wide interior view of a repurposed vintage sleeper train carriage transformed into a single-chair barbershop. One oxblood leather barber chair bolted flush to the narrow teak floor faces a wide panoramic window streaking past coastal cliffs, while brass shaving mugs sit clipped neatly into spring-loaded wall brackets built to hold firm around curves.
 ````
 
-#### 62. Tiny bookshop tucked beneath spiral stairs
+#### 64. Tiny bookshop tucked beneath spiral stairs
 
 ![Tiny bookshop tucked beneath spiral stairs](https://raw.githubusercontent.com/freebeatfit/awesome-qwen-image-3-5-prompts/main/previews/fb-stairwell-bookshop.jpg)
 
@@ -520,109 +536,109 @@ Wide interior view of a repurposed vintage sleeper train carriage transformed in
 Interior photograph of a micro-bookshop built strictly inside the triangular hollow beneath an antique iron spiral staircase in Lisbon. Every wooden stair riser pulls out as a slim drawer filled with hand-numbered paperbacks; one brass gooseneck lamp swings down from the central iron pole over a single worn leather stool. Terracotta dust, warm oiled oak, and cool daylight spilling from above.
 ````
 
-#### 63. Qwen Image 3.5 Text To Image 1K
+#### 65. Qwen Image 3.5 Text To Image 1K
 
 ````text
 Minimalist exhibition poster on textured matte paper with crisp bilingual typography: headline 'DESIGN FORUM 2026' and subtitle '上海设计论坛' in clean Swiss sans-serif layout, cobalt blue geometric accent on warm off-white stock, studio overhead lighting.
 ````
 
-#### 64. Qwen Image 3.5 Text To Image 2K
+#### 66. Qwen Image 3.5 Text To Image 2K
 
 ````text
 Editorial studio still-life on a dark green veined marble plinth against a warm sand backdrop: a ribbed cobalt-blue glass vase, two fresh pears in a speckled ceramic dish, and three linen-bound books stacked neatly on the right, directional afternoon sunlight, crisp 2K detail.
 ````
 
-#### 65. Qwen Image 3.5 Transparent Png
+#### 67. Qwen Image 3.5 Transparent Png
 
 ````text
 Clean isometric 3D icon of a matte ceramic espresso cup with subtle steam curl and a brushed steel saucer, soft studio rim light, crisp silhouette, isolated subject with no backdrop or floor shadow.
 ````
 
-#### 66. Change alley spray mural to Stay Soft
+#### 68. Change alley spray mural to Stay Soft
 
 ````text
 In this uploaded wide photograph of a sun-bleached brick alleyway, replace the large spray-painted word stretching across the side wall with "STAY SOFT" in chunky overlapping turquoise-and-ochre bubble letters with realistic overspray and fine paint drips. Let the lettering break faithfully over every mortar joint, peeling plaster patch, metal conduit pipe, and diagonal shadow; change nothing else.
 ````
 
-#### 67. Change hanging bakery sign to new name
+#### 69. Change hanging bakery sign to new name
 
 ````text
 In this uploaded exterior photograph of a corner bakery, replace the painted lettering on the hanging wooden shop sign with "CRUMB & TIDE" in tall hand-brushed cream serif capitals. Preserve the weathered dark green paint grain, chipped corners, iron hanging brackets, subtle daylight glare, perspective angle, and entire surrounding street facade exactly as uploaded.
 ````
 
-#### 68. Replace faded T-shirt print with No Signal
+#### 70. Replace faded T-shirt print with No Signal
 
 ````text
 In this uploaded candid portrait of a young man wearing a faded navy cotton T-shirt, change the cracked chest print text to "NO SIGNAL" in distressed off-white varsity block letters. Make the lettering bend, wrinkle, and foreshorten naturally across the chest folds and fabric drape, keeping the pilling, faded wash, face, hair, posture, and background strictly identical.
 ````
 
-#### 69. Replace worn paperback title with Salt Hours
+#### 71. Replace worn paperback title with Salt Hours
 
 ````text
 In this uploaded close-up photograph of a worn paperback book resting on a coffee table, replace the printed title text on the front cover with "SALT HOURS" in slightly faded condensed black sans serif, keeping the exact vertical placement and alignment. Match every paper crease, spine wear mark, glossy scuff, thumb shadow, and wood tabletop grain as uploaded.
 ````
 
-#### 70. Update café chalkboard special to Chinese
+#### 72. Update café chalkboard special to Chinese
 
 ````text
 In this uploaded photo of a café A-frame chalkboard menu on a brick sidewalk, replace the main daily special line across the middle with "桂花冷萃 · ¥28" written in natural dusty white hand-lettering with subtle chalk smudges and uneven pressure. Keep the wooden frame, hinge scratches, surrounding menu lines, brick pavement, and morning shadow completely unchanged.
 ````
 
-#### 71. Add sleeping tortoiseshell cat to armchair
+#### 73. Add sleeping tortoiseshell cat to armchair
 
 ````text
 On the empty velvet armchair in the left foreground of this uploaded living room photograph, add a sleepy tortoiseshell cat curled tightly onto a folded cream knit throw, gently compressing the cushion underneath its weight. Preserve every other piece of furniture, wall frame, rug pattern, shadow direction, and daylight tone exactly as uploaded.
 ````
 
-#### 72. Replace frisbee with red helium balloon
+#### 74. Replace frisbee with red helium balloon
 
 ````text
 In this uploaded photograph of a golden retriever relaxing on a grassy park picnic blanket, replace the deflated orange frisbee near his front paws with a glossy red helium balloon whose white string is looped once loosely around his collar, pulling slightly upward. Keep the dog's pose, fur, picnic blanket, distant people, dappled tree shadows, and framing exactly as uploaded.
 ````
 
-#### 73. Shape rising coffee steam into seahorse
+#### 75. Shape rising coffee steam into seahorse
 
 ````text
 In this uploaded close-up photograph of a ceramic coffee mug on a wooden café table, reshape the rising white steam plume into a delicate curling silhouette of a tiny winged seahorse fading softly at its edges. Do not change the mug, latte art, tabletop grain, window reflections, or background blur.
 ````
 
-#### 74. Turn black umbrella fabric into beveled glass
+#### 76. Turn black umbrella fabric into beveled glass
 
 ````text
 Using this uploaded street photo of a commuter holding a black umbrella in the rain, replace only the dark fabric canopy with thick transparent beveled glass showing subtle warped reflections of the streetlights above. Keep the commuter's face, coat, hand on the handle, wet pavement, falling raindrops, and surrounding storefronts completely unchanged.
 ````
 
-#### 75. Turn puddle reflection into midnight city
+#### 77. Turn puddle reflection into midnight city
 
 ````text
 In this uploaded daytime photograph of a rain-soaked city intersection, leave the overcast afternoon sky, cars, buildings, and pedestrians completely untouched, but replace only the reflection inside the large foreground puddle so it displays the exact same buildings lit up at midnight with glowing neon windows and wet red tail-light streaks.
 ````
 
-#### 76. Convert photo into Prussian blue cyanotype
+#### 78. Convert photo into Prussian blue cyanotype
 
 ````text
 Convert this uploaded photograph into a wet-processed Prussian blue cyanotype print on rough cold-press watercolor paper. Replace all midtones with layered cobalt and indigo exposure washes, leave bright highlights as bare creamy paper fiber, and finish all four outer edges with irregular brushed chemical margins and faint dried water blooms. Keep every object, person, angle, and structural proportion faithfully intact.
 ````
 
-#### 77. Rebuild photo as leaded stained glass panel
+#### 79. Rebuild photo as leaded stained glass panel
 
 ````text
 Rebuild this uploaded photograph as an antique leaded stained-glass window panel backlit by overcast daylight. Break every surface into faceted translucent glass tiles filled with trapped air bubbles, streaky color swirls, and faint kiln ripples, joined by dark oxidized lead cames soldered at slightly uneven seams with light grime near the lower corners. Retain the exact framing, subject positions, and recognizable features from the source photo.
 ````
 
-#### 78. Redraw photo in charcoal and white chalk
+#### 80. Redraw photo in charcoal and white chalk
 
 ````text
 Re-execute this uploaded photograph as a raw observational drawing made with compressed vine charcoal and dry white pastel chalk on toned warm-gray kraft paper. Block major shadows with dusty broad side-strokes, define crisp edges with sharp black linework and smudged thumb blending, let paper tooth show through midtones, and mark bright reflections with quick chalk dashes. Preserve the original likeness, pose, background layout, and perspective exactly.
 ````
 
-#### 79. Restyle photo as two-color linocut print
+#### 81. Restyle photo as two-color linocut print
 
 ````text
 Re-render this uploaded photograph as a two-color hand-pulled linocut block print on textured off-white cotton rag paper. Use thick matte carbon black ink for deep carved shadows, muted vermilion ink for one bold highlight area, crisp angular white gouge lines showing directional knife marks, and uneven ink transfer where the brayer ran thin. Keep the original subjects, exact poses, framing, and proportions completely recognizable.
 ````
 
-#### 80. Transform photo into stitched wool felt collage
+#### 82. Transform photo into stitched wool felt collage
 
 ````text
 Transform this uploaded photograph into a flat-lay tactile piece crafted entirely from layered wool felt sheets and hand-stitched embroidery thread. Build skies, walls, and clothing from cut fuzzy felt shapes stacked with soft edge shadows, outline small details in uneven running stitches and French knots using matte cotton floss, and show natural fiber weave throughout. Preserve the exact composition, silhouettes, and layout of the original image.
@@ -650,8 +666,8 @@ Transform this uploaded photograph into a flat-lay tactile piece crafted entirel
 | `Craft photography` | 1 |
 | `Display lettering` | 1 |
 | `Educational layout` | 1 |
+| `Glass and steam` | 1 |
 | `Industrial illustration` | 1 |
-| `Long edit chains` | 1 |
 
 ## ⚙️ 更新机制
 

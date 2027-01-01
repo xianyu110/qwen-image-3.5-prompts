@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 14:27:42",
+  "generated_at": "2027-01-01 02:45:17",
   "sources": [
     {
       "id": "freebeatfit-qwen35",
@@ -21,8 +21,8 @@
       "label": "Visual Prompt Gallery & Reusable Templates",
       "license": "详见源仓库; 案例图片与提示词归原作者",
       "url": "https://github.com/BeatAPI/awesome-qwen-image-3-5-prompts",
-      "files": 21,
-      "entries": 21,
+      "files": 23,
+      "entries": 23,
       "status": "ok"
     },
     {
